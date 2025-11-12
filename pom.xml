@@ -18,7 +18,7 @@
 
     <properties>
         <java.version>21</java.version>
-        <embabel-agent.version>0.1.4</embabel-agent.version>
+        <embabel-agent.version>0.2.0</embabel-agent.version>
     </properties>
 
     <dependencies>
@@ -32,16 +32,9 @@
 
         <dependency>
             <groupId>com.embabel.agent</groupId>
-            <artifactId>embabel-agent-starter-openai</artifactId>
+            <artifactId>embabel-agent-starter-ollama</artifactId>
             <version>${embabel-agent.version}</version>
         </dependency>
-
-        <!-- Uncomment to use Anthropic models -->
-        <!--        <dependency>-->
-        <!--            <groupId>com.embabel.agent</groupId>-->
-        <!--            <artifactId>embabel-agent-starter-anthropic</artifactId>-->
-        <!--            <version>${embabel-agent.version}</version>-->
-        <!--        </dependency>-->
 
         <dependency>
             <groupId>com.embabel.agent</groupId>
@@ -74,25 +67,4 @@
             </plugin>
         </plugins>
     </build>
-
-    <repositories>
-        <repository>
-            <id>embabel-releases</id>
-            <url>https://repo.embabel.com/artifactory/libs-release</url>
-            <snapshots>
-                <enabled>false</enabled>
-            </snapshots>
-        </repository>
-        <repository>
-            <id>embabel-snapshots</id>
-            <url>https://repo.embabel.com/artifactory/libs-snapshot</url>
-            <releases>
-                <enabled>false</enabled>
-            </releases>
-            <snapshots>
-                <enabled>true</enabled>
-            </snapshots>
-        </repository>
-    </repositories>
-
 </project>
